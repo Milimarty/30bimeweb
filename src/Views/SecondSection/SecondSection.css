@@ -1,0 +1,12 @@
+.secondSection{
+    background: white;
+    width: 100%;
+    height: auto;
+    padding: 40px;
+}
+.cardViewContainer{
+    margin-top: 15px;
+    text-align:center;
+    align-items:center;
+    padding:auto;
+}
