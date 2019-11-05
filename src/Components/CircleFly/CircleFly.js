@@ -14,14 +14,18 @@ export default class CircleFly extends Component {
         setTimeout(()=>{
             this.setState({isMoving:!this.state.isMoving});
             // this.timer()
-        },1000)
+        },this.props.time)
 
     };
 
     render() {
         this.timer();
         return (
-            <div className={style.container}>
+            <div style={{
+                width:this.props.width,
+                height:this.props.height,
+
+            }}  className={style.container}>
                 <div className={this.state.isMoving? style.circle: style.circle2}  >
                     <div
                         style={{

@@ -15,8 +15,6 @@ class App extends Component {
                     <FirstSection/>
                     <SecondSection/>
                     <ThirdSection/>
-
-
                 </BrowserRouter>
 
             </div>

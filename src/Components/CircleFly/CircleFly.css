@@ -4,7 +4,7 @@
     align-items:center;
     text-align:center;
     position:relative;
-    transition:all ease-in-out 200ms
+    transition:all ease-in-out 200ms;
 
 }
 
@@ -18,8 +18,9 @@
     position: absolute;
     transition:all ease-in-out 1000ms;
     box-shadow: 3px 3px 6px 3px rgba(0, 0, 0, 0.16);
+    left: calc(50% - 40%);
 
-
+    overflow-y: hidden;
 }
 .circle2{
     top: 0;
@@ -31,7 +32,8 @@
     position: absolute;
     transition:all ease-in-out 800ms;
     box-shadow: 3px 3px 6px 3px rgba(0, 0, 0, 0.16);
-
+    overflow-y: hidden;
+    left: calc(50% - 40%);
 }
 
 .logo{
