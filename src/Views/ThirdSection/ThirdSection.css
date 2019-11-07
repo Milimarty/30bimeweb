@@ -2,8 +2,10 @@
     text-align: center;
     background: url("../../assets/img/third_section_wallpaper.svg");
     height: 800px;
-    background-size: contain;
+    background-size: cover;
     background-repeat: no-repeat;
+    width: 100%;
+    overflow-x: hidden;
     /*background-attachment: fixed;*/
 }
 

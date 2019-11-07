@@ -6,6 +6,7 @@ import FirstSection from "./Views/FirstSection/FirstSection";
 import SecondSection from "./Views/SecondSection/SecondSection";
 import ThirdSection from "./Views/ThirdSection/TihrdSection";
 import CircleFly from "./Components/CircleFly/CircleFly";
+import FourthSection from "./Views/FourthSection/FourthSection";
 
 class App extends Component {
     render() {
@@ -15,6 +16,10 @@ class App extends Component {
                     <FirstSection/>
                     <SecondSection/>
                     <ThirdSection/>
+                    <br/>
+                    <br/>
+                    <br/>
+                    <FourthSection/>
                 </BrowserRouter>
 
             </div>

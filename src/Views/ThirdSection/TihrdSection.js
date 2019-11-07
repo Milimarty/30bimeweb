@@ -43,7 +43,7 @@ export default class ThirdSection extends Component {
                                     float:"right"
                                 }}>
 
-                                <CircleFly  time={1000}width={"150px"} height={"150px"}  logo={plane}/>
+                                <CircleFly  time={1000} width={"150px"} height={"150px"}  logo={plane}/>
                                 </div>
                             </Col>
 
@@ -61,7 +61,7 @@ export default class ThirdSection extends Component {
                                 <CircleFly time={450} width={"180px"} height={"180px"}  logo={bimeomer}/>
                                 </div>
                             </Col>
-                            <Col  xs={0} sm={0} md={4} lg={6} xl={6}>
+                            <Col  xs={0} sm={0} md={6} lg={6} xl={6}>
 
                                 <CircleFly time={800} width={"120px"} height={"120px"}  logo={car}/>
                             </Col>

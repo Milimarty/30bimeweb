@@ -1,0 +1,120 @@
+.fourthSectionContainer {
+    text-align: center;
+    background: url("../../assets/img/fourth_section_wallpaper.svg");
+    height: 500px;
+    background-size: contain;
+    background-position: center top;
+    background-repeat: no-repeat;
+    overflow-x: hidden;
+    /*background-attachment: fixed;*/
+}
+
+.firstRectangle {
+    height: 120px;
+    width: 80%;
+    float: right;
+    background: #272C44;
+    border-radius: 20px;
+    box-shadow: 3px 3px 6px 3px rgba(0, 0, 0, 0.16);
+    transition: all ease-in-out 200ms;
+
+}
+
+.secondRectangle {
+    height: 120px;
+    width: 80%;
+    float: left;
+    box-shadow: 3px 3px 6px 3px rgba(0, 0, 0, 0.16);
+    background: #A744A4;
+    border-radius: 20px;
+    transition: all ease-in-out 200ms;
+
+}
+
+.logoSocial {
+    margin: auto;
+    width: 40px;
+    height: 40px;
+}
+
+.logoSocialContainer {
+    text-align: right;
+    padding-top: 25px;
+}
+
+.socialContainer {
+    text-align: right;
+    padding-top: 10px;
+    color: white;
+    font-size: 25px;
+    font-weight: Bold;
+    padding-right: 25px
+}
+
+.lineDiv {
+    height: 150px;
+    width: 1px;
+    background: #D2D2D2;
+    border-radius: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.willowSection {
+    color: white;
+    font-size: 15px;
+    padding-top: 50px;
+}
+
+.titleLogo {
+    text-align: right;
+    color: white;
+    font-size: 20px;
+    font-weight: Bold;
+    padding-right: 25px;
+}
+
+.rectangleLogos {
+    margin: auto;
+    width: 60px;
+    height: 60px;
+}
+
+.rectangleLogoContainer {
+    text-align: right;
+    padding-top: 10px;
+
+}
+
+.phn {
+    text-align: right;
+    padding-top: 10px;
+    color: white;
+    font-size: 20px;
+    font-weight: Bold;
+    padding-right: 25px;
+}
+
+.email {
+    text-align: right;
+    padding-top: 10px;
+    color: white;
+    font-size: 17px;
+    font-weight: Bold;
+    padding-right: 30px
+}
+.firstRectangle:hover{
+    box-shadow: 3px 3px 6px 6px rgba(172, 66, 166, 0.5);
+    width: 85%;
+    cursor: default;
+    height: 125px;
+
+}
+.secondRectangle:hover{
+    box-shadow: 3px 3px 6px 6px rgba(172, 66, 166, 0.5);
+    width: 85%;
+    cursor: default;
+    height: 125px;
+
+
+}

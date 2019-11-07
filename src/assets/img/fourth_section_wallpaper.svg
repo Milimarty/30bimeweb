@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="710" viewBox="0 0 1920 710">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_20" data-name="Rectangle 20" width="1920" height="710" transform="translate(0 3143)" fill="#fff"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="-0.111" y1="0.537" x2="1.052" y2="0.528" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#3b1374"/>
+      <stop offset="0.179" stop-color="#4d1779"/>
+      <stop offset="0.495" stop-color="#a541a3"/>
+      <stop offset="0.686" stop-color="#bc6db8"/>
+      <stop offset="0.89" stop-color="#d0a3cf"/>
+      <stop offset="1" stop-color="gray"/>
+    </linearGradient>
+    <filter id="Union_2" x="164" y="42.366" width="1611.875" height="1279.88" filterUnits="userSpaceOnUse">
+      <feOffset dx="10" dy="-6" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Mask_Group_2" data-name="Mask Group 2" transform="translate(0 -3143)" clip-path="url(#clip-path)">
+    <g id="Group_14" data-name="Group 14">
+      <path id="Path_12" data-name="Path 12" d="M34,0A34,34,0,1,1,0,34,34,34,0,0,1,34,0Z" transform="translate(99 3166)" fill="#a7339e"/>
+      <g transform="matrix(1, 0, 0, 1, 0, 3143)" filter="url(#Union_2)">
+        <path id="Union_2-2" data-name="Union 2" d="M-1587.919,1235.182-1673.3,863.051l-300.7-68.259c-12.594-2.859-20.068-13.826-16.694-24.5L-1748.429,4.318c3.375-10.669,16.319-17,28.914-14.142L-595.792,245.259c8.914,1.662,16.258,7.649,18.11,15.723l178.609,778.431c2.489,10.842-5.87,21.341-18.669,23.449L-1560.239,1251a27.889,27.889,0,0,1-4.531.371C-1575.845,1251.371-1585.726,1244.737-1587.919,1235.182Z" transform="translate(2155.51 67.88)" fill="url(#linear-gradient)"/>
+      </g>
+    </g>
+  </g>
+</svg>
