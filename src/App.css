@@ -11,6 +11,6 @@
   overflow-y: scroll !important;
 }
 @font-face {
-    font-family: 'IRANYekan';
-    src: local('IRANYekan'), url(./assets/fonts/IRANYekanMedium.ttf) format('ttf');
+    font-family: IRANYekan;
+    src: local(IRANYekan), url(./assets/fonts/IRANYekanMedium.ttf) format('ttf');
 }
