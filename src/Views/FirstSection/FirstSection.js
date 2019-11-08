@@ -7,14 +7,13 @@ import ReactDOM from "react-dom";
 export default class FirstSection extends Component {
 
 
-
     render() {
         return (
 
             <div className={style.firstSection}>
                 <div style={{
                     width: '100%',
-                    height:'20%'
+                    height: '20%'
                 }}>
                     <NavBar/>
                 </div>
@@ -38,10 +37,12 @@ export default class FirstSection extends Component {
                         background: "transparent",
                         padding: '10px',
                         color: 'white',
-                        textAlignment: "right"
+                        textAlignment: "right",
+                        direction:"rtl"
                     }}>
 
-                        این سامانه طراحی شده توسط تیم خبر و از اعضای کل گنده کار آرفرین و کدر های تاپ جهان !!!
+                        سامانه صدور آنلاین cmr جهت راحتی شرکت های حمل نقل طراحی که توسط ای سامانه می توان به صورت
+                        آنلاین cmr خود را صادر و رهگیری کنید
                     </div>
                 </div>
             </div>

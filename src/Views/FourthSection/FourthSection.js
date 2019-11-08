@@ -51,7 +51,7 @@ export default class ThirdSection extends Component {
                                                     <div
                                                         className={style.email}
                                                     >
-                                                        <a  href="mailto: milimarty.mm@gmail.com"> milimarty.mm@gmail.com</a>
+                                                        <a  href="mailto:info@30bime.ir"> info@30bime.ir</a>
 
                                                     </div>
                                                 </Col>
@@ -99,7 +99,7 @@ export default class ThirdSection extends Component {
                                                 </Col>
                                                 <Col xl={12} sm={12} lg={12} md={12} xs={12}>
                                                     <div className={style.phn}>
-                                                        <a  href="tel:0443-333-3333">  0443-333-3333</a>
+                                                        <a  href="tel:021885371302"> 021-8853 7130-2</a>
 
                                                     </div>
                                                 </Col>
@@ -164,7 +164,7 @@ export default class ThirdSection extends Component {
                                                 <div
                                                     className={style.socialContainer}
                                                 >
-                                                    <a  href="https://www.instagram.com/_milimarty/">  Instagram</a>
+                                                    <a  href="https://www.instagram.com/30bime.ir/">  Instagram</a>
 
 
                                                 </div>
@@ -193,7 +193,7 @@ export default class ThirdSection extends Component {
                                                 <div
                                                     className={style.socialContainer}
                                                 >
-                                                    <a href="whatsapp://send?abid=000-00-000&text=سلام">WhatsApp</a>
+                                                    <a href="whatsapp://send?abid=021885371302&text=سلام">WhatsApp</a>
 
                                                 </div>
                                             </Col>
@@ -229,27 +229,21 @@ export default class ThirdSection extends Component {
 
 
                                         <Col xl={12} sm={12} lg={12} md={12} xs={12}>
-                                            <div style={{
-                                                textAlign: "right",
-                                                color: "white",
-                                                fontSize: "20px",
-                                                fontWeight: "Bold",
-                                                paddingRight: "25px",
-                                            }}>
+                                            <div
+
+                                                className={style.addressTitle}
+
+                                            >
                                                 آدرس دفتر مرکزی
                                             </div>
                                         </Col>
                                         <Col xl={12} sm={12} lg={12} md={12} xs={12}>
-                                            <div style={{
-                                                textAlign: "right",
-                                                paddingTop: "10px",
-                                                color: "white",
-                                                fontSize: "20px",
-                                                fontWeight: "Bold",
-                                                paddingRight: "25px",
-                                            }}>
+                                            <div
 
-                                                آرژانتین
+                                                className={style.addressDescription}
+                                            >
+
+                                                تهران : میدان آرژانتین، خيابان احمد قصير (بخارست)، خيابان شانزدهم غربی، شماره 13 واحد 4
                                             </div>
                                         </Col>
 

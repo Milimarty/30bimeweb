@@ -23,9 +23,12 @@ export default class ThirdSection extends Component {
                         </div>
                         <div>
                             <p className={style.description}>
-                                بیمه های مسئولیت به طور مستقیم در تنظیم روابط اجتماعی افراد جامعه، شناخت افراد از حقوق و
-                                مسئولیتهای یکدیگر و تامین امنیت حرفه ای مشاغل و فعالیتها تاثیر گذار می باشد. بیمه‌های
-                                مهندسی برای تحت پوشش بیمه قرار دادن فعالیت مهندسین در رشته‌های گوناگون می‌باشد.
+                                در شرایط اقتصادی، اجتماعی و فرهنگی کنونی کشور نقش بیمه و تاثیر آن بر حفظ سرمایه ها و
+                                ایجاد امنیت و آرامش در فضای کسب و کار و اجتماع بر کسی پوشیده نیست. این کارگزاری به عنوان
+                                یکی از کارگزاری های خلاق و پیشرو در صنعت بیمه کشور و وجود بازار رقابتی در نظر دارد تا
+                                بحول و قوه الهی بتواند با استفاده از پیشرفته ترین فناوری اطلاعات و برخورداری از
+                                کارشناسان خبره، متعهد و با تجربه خدمات شایان و در شان مشتری را ارائه و آرامش خاطر آنان
+                                را فراهم نماید
 
 
                             </p>
@@ -33,37 +36,37 @@ export default class ThirdSection extends Component {
 
 
                         <Container>
-                        <Row  className="justify-content-md-center" >
+                            <Row className="justify-content-md-center">
 
-                            <Col  xs={0} sm={0} md={6} lg={6} xl={6}>
-                                <CircleFly time={500} width={"120px"} height={"120px"}  logo={human}/>
-                            </Col>
-                            <Col  xs={0} sm={0} md={6} lg={6} xl={6}>
-                                <div style={{
-                                    float:"right"
-                                }}>
+                                <Col xs={0} sm={0} md={6} lg={6} xl={6}>
+                                    <CircleFly time={500} width={"120px"} height={"120px"} logo={human}/>
+                                </Col>
+                                <Col xs={0} sm={0} md={6} lg={6} xl={6}>
+                                    <div style={{
+                                        float: "right"
+                                    }}>
 
-                                <CircleFly  time={1000} width={"150px"} height={"150px"}  logo={plane}/>
-                                </div>
-                            </Col>
+                                        <CircleFly time={1000} width={"150px"} height={"150px"} logo={plane}/>
+                                    </div>
+                                </Col>
 
 
-                        </Row>
+                            </Row>
                         </Container>
                         <Row style={{
-                            marginTop:"50px"
-                        }} className="justify-content-md-center" >
+                            marginTop: "50px"
+                        }} className="justify-content-md-center">
 
-                            <Col   xs={0} sm={0} md={6} lg={6} xl={6}>
+                            <Col xs={0} sm={0} md={6} lg={6} xl={6}>
                                 <div style={{
-                                    float:"left"
+                                    float: "left"
                                 }}>
-                                <CircleFly time={450} width={"180px"} height={"180px"}  logo={bimeomer}/>
+                                    <CircleFly time={450} width={"180px"} height={"180px"} logo={bimeomer}/>
                                 </div>
                             </Col>
-                            <Col  xs={0} sm={0} md={6} lg={6} xl={6}>
+                            <Col xs={0} sm={0} md={6} lg={6} xl={6}>
 
-                                <CircleFly time={800} width={"120px"} height={"120px"}  logo={car}/>
+                                <CircleFly time={800} width={"120px"} height={"120px"} logo={car}/>
                             </Col>
 
 

@@ -146,3 +146,21 @@
     color: rgba(138, 138, 138, 0.8);
     text-decoration: none;
 }
+.addressDescription {
+     text-align: right;
+     padding-top: 10px;
+     color: white;
+     font-size: 20px;
+     font-weight: Bold;
+     padding-right: 25px;
+ }
+
+.addressTitle {
+    text-align: right;
+    color: white;
+    font-size: 20px;
+    font-weight: Bold;
+    padding-right: 25px;
+
+
+}
