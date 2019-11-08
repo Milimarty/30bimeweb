@@ -24,7 +24,7 @@
     height: 120px;
     width: 80%;
     float: left;
-    box-shadow: 3px 3px 6px 3px rgba(0, 0, 0, 0.16);
+    box-shadow: 3px 3px 6px 3px rgba(0, 0,0, 0.16);
     background: #A744A4;
     border-radius: 20px;
     transition: all ease-in-out 200ms;
@@ -105,16 +105,44 @@
 }
 .firstRectangle:hover{
     box-shadow: 3px 3px 6px 6px rgba(172, 66, 166, 0.5);
-    width: 85%;
-    cursor: default;
-    height: 125px;
 
 }
 .secondRectangle:hover{
     box-shadow: 3px 3px 6px 6px rgba(172, 66, 166, 0.5);
-    width: 85%;
-    cursor: default;
-    height: 125px;
 
 
+}
+
+.email > a:link {
+    color: white;
+    text-decoration: none;
+}
+.email > a:hover {
+    color: rgba(138, 138, 138, 0.8);
+    text-decoration: none;
+}
+
+.phn > a:link {
+    color: white;
+    text-decoration: none;
+}
+.phn > a:hover {
+    color: rgba(138, 138, 138, 0.8);
+    text-decoration: none;
+}
+
+.socialContainer > a {
+    color: white;
+    text-decoration: none;
+}
+.socialContainer > a:hover {
+    color: rgba(138, 138, 138, 0.8);
+    text-decoration: none;
+}.willowSection > a {
+    color: white;
+    text-decoration: none;
+}
+.willowSection > a:hover {
+    color: rgba(138, 138, 138, 0.8);
+    text-decoration: none;
 }

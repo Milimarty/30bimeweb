@@ -51,7 +51,8 @@ export default class ThirdSection extends Component {
                                                     <div
                                                         className={style.email}
                                                     >
-                                                        milimarty.mm@gmail.com
+                                                        <a  href="mailto: milimarty.mm@gmail.com"> milimarty.mm@gmail.com</a>
+
                                                     </div>
                                                 </Col>
                                             </Row>
@@ -98,7 +99,8 @@ export default class ThirdSection extends Component {
                                                 </Col>
                                                 <Col xl={12} sm={12} lg={12} md={12} xs={12}>
                                                     <div className={style.phn}>
-                                                        0443-333-3333
+                                                        <a  href="tel:0443-333-3333">  0443-333-3333</a>
+
                                                     </div>
                                                 </Col>
                                             </Row>
@@ -162,7 +164,9 @@ export default class ThirdSection extends Component {
                                                 <div
                                                     className={style.socialContainer}
                                                 >
-                                                    Instagram
+                                                    <a  href="https://www.instagram.com/_milimarty/">  Instagram</a>
+
+
                                                 </div>
                                             </Col>
                                         </Row>
@@ -189,7 +193,8 @@ export default class ThirdSection extends Component {
                                                 <div
                                                     className={style.socialContainer}
                                                 >
-                                                    WhatsApp
+                                                    <a href="whatsapp://send?abid=000-00-000&text=سلام">WhatsApp</a>
+
                                                 </div>
                                             </Col>
                                         </Row>
@@ -260,7 +265,8 @@ export default class ThirdSection extends Component {
                                 <div
                                     className={style.willowSection}
                                 >
-                                    created BY LOVE in WilloW-Team
+                                    <a  href="http://willow-team.com">  created BY LOVE in WilloW-Team</a>
+
                                 </div>
                             </Col>
                         </Row>
