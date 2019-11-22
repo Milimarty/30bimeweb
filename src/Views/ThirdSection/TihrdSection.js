@@ -16,8 +16,7 @@ export default class ThirdSection extends Component {
             <div className={style.thirdSectionContainer}>
                 <Row className="justify-content-md-center">
                     <Col>
-                        <br/>
-                        <br/>
+
                         <div className={style.title}>
                             درباره ما
                         </div>
@@ -28,8 +27,20 @@ export default class ThirdSection extends Component {
                                 یکی از کارگزاری های خلاق و پیشرو در صنعت بیمه کشور و وجود بازار رقابتی در نظر دارد تا
                                 بحول و قوه الهی بتواند با استفاده از پیشرفته ترین فناوری اطلاعات و برخورداری از
                                 کارشناسان خبره، متعهد و با تجربه خدمات شایان و در شان مشتری را ارائه و آرامش خاطر آنان
-                                را فراهم نماید
+                                را فراهم نماید.
+                                {<br/>}
 
+                                {<div style={{
+                                    marginTop:"10px",
+                                    marginBottom:"10px",
+                                }} className={style.title} > چشم انداز</div>}
+                                ارائه خدمات الکترونیکی به ذینفعان با اختصاص سایت اختصاصی کارگزاری
+                                {<br/>}
+
+                                نوآوری و خلاقیت در جهت ارائه خدمات بیمه ای
+
+                                {<br/>}
+                                مشتری مداری
 
                             </p>
                         </div>
@@ -38,15 +49,16 @@ export default class ThirdSection extends Component {
                         <Container>
                             <Row className="justify-content-md-center">
 
-                                <Col xs={0} sm={0} md={6} lg={6} xl={6}>
+                                <Col  xs={0} sm={0} md={6} lg={6} xl={6}>
                                     <CircleFly time={500} width={"120px"} height={"120px"} logo={human}/>
                                 </Col>
-                                <Col xs={0} sm={0} md={6} lg={6} xl={6}>
+                                <Col  className={style.clear}
+                                     xs={0} sm={0} md={6} lg={6} xl={6}>
                                     <div style={{
                                         float: "right"
                                     }}>
 
-                                        <CircleFly time={1000} width={"150px"} height={"150px"} logo={plane}/>
+                                        <CircleFly time={1000} width={"150px" } height={"150px"} logo={plane}/>
                                     </div>
                                 </Col>
 
@@ -55,16 +67,18 @@ export default class ThirdSection extends Component {
                         </Container>
                         <Row style={{
                             marginTop: "50px"
-                        }} className="justify-content-md-center">
+                        }} className= {[style.clear ,"justify-content-md-center"].join(" ")}>
 
-                            <Col xs={0} sm={0} md={6} lg={6} xl={6}>
+                            <Col
+                                xs={0} sm={0} md={6} lg={6} xl={6}>
                                 <div style={{
                                     float: "left"
                                 }}>
                                     <CircleFly time={450} width={"180px"} height={"180px"} logo={bimeomer}/>
                                 </div>
                             </Col>
-                            <Col xs={0} sm={0} md={6} lg={6} xl={6}>
+                            <Col
+                                xs={0} sm={0} md={6} lg={6} xl={6}>
 
                                 <CircleFly time={800} width={"120px"} height={"120px"} logo={car}/>
                             </Col>
