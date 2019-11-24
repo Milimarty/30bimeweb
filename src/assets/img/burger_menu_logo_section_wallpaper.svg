@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="600" height="500" viewBox="0 0 600 500">
+  <defs>
+    <linearGradient id="linear-gradient" x1="1" y1="0.617" x2="0" y2="0.608" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#dbbedc"/>
+      <stop offset="0" stop-color="#c688c3"/>
+      <stop offset="0.151" stop-color="#bc6cb8"/>
+      <stop offset="0.405" stop-color="#9a2e9a"/>
+      <stop offset="0.744" stop-color="#611e80"/>
+      <stop offset="0.937" stop-color="#3e1375"/>
+      <stop offset="1" stop-color="#2f166f"/>
+    </linearGradient>
+  </defs>
+  <rect id="Rectangle_23" data-name="Rectangle 23" width="600" height="500" fill="url(#linear-gradient)"/>
+</svg>

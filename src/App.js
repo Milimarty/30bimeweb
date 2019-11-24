@@ -5,9 +5,7 @@ import {BrowserRouter} from "react-router-dom";
 import FirstSection from "./Views/FirstSection/FirstSection";
 import SecondSection from "./Views/SecondSection/SecondSection";
 import ThirdSection from "./Views/ThirdSection/TihrdSection";
-import CircleFly from "./Components/CircleFly/CircleFly";
 import FourthSection from "./Views/FourthSection/FourthSection";
-import MenuItem from "./Components/MenuItem/MenuItem";
 
 class App extends Component {
     render() {

@@ -11,6 +11,8 @@ import help from "../../assets/img/help.svg"
 import lamplogo from "../../assets/img/lamp.svg"
 import InsuranceItemList from "../InsuranceItemList/InsuranceItemList";
 import burgerMenuOpen from "../../assets/img/burger_menu.svg"
+import BurgerMenu from "../BurgerMenu/BurgerMenu";
+import BurgerMenuItem from "../BurgerMenuItem/BurgerMenuItem";
 
 export default class NavBar extends Component {
      i = 0;
@@ -147,7 +149,18 @@ export default class NavBar extends Component {
 
                     </nav>
 
-                    <div className={this.state.isBurgerMenuOpen?style.burgerMenu:style.overflowHidden}><br/></div>
+                    <div
+                        className = {this.state.isBurgerMenuOpen?style.burgerMenu:style.overflowHidden}
+                    >
+                        <BurgerMenu
+                            onCloseClick={()=>{
+                            this.setState({isBurgerMenuOpen:!this.state.isBurgerMenuOpen})
+
+                        }}>
+
+
+                        </BurgerMenu>
+                    </div>
 
                     <div className={style.mainMobileTitle}>
                         کارگزاری رسمی بیمه مرکزی
