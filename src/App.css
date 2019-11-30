@@ -9,3 +9,7 @@
  html{
   overflow-y: scroll !important;
 }
+
+ a:link {
+    text-decoration: none;
+}

@@ -12,9 +12,8 @@ import lamplogo from "../../assets/img/lamp.svg"
 import InsuranceItemList from "../InsuranceItemList/InsuranceItemList";
 import burgerMenuOpen from "../../assets/img/burger_menu.svg"
 import BurgerMenu from "../BurgerMenu/BurgerMenu";
-import BurgerMenuItem from "../BurgerMenuItem/BurgerMenuItem";
-
-export default class NavBar extends Component {
+import {Redirect, withRouter} from "react-router";
+ class NavBar extends Component {
      i = 0;
     state = {
         headerOffset: null,
@@ -40,7 +39,7 @@ export default class NavBar extends Component {
             },
             {
                 title: "مشاوران",
-                description: "/1",
+                description: "/consultants",
                 logo: help,
                 link: "",
                 onClick: () => {
@@ -71,6 +70,7 @@ export default class NavBar extends Component {
             left: 0,
             behavior: 'smooth'
         });
+        this.props.history.push('/')
     };
     openBurgerMenu = ()=>{
         this.setState({isBurgerMenuOpen:!this.state.isBurgerMenuOpen})
@@ -106,7 +106,7 @@ export default class NavBar extends Component {
                     <nav>
                         <ul>
                             <li><Link onClick={this.contactUs} to={'#'}>تماس با ما</Link></li>
-                            <li><Link onClick={this.contactUs} to={'#'}>
+                            <li><Link  to={'#'}>
                                 رشته های بیمه ای
                                 <div className={[style.insurance, style.navMenu].join(' ')}>
                                     <div className={[style.insurance, style.navMenuItemSection].join(' ')}>
@@ -193,3 +193,4 @@ export default class NavBar extends Component {
 
 }
 
+export default  withRouter(NavBar)

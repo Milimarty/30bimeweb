@@ -9,9 +9,16 @@ import human from "../../assets/img/insurance_human.svg";
 import checklistLogo from "../../assets/img/checklist.svg";
 import bimeEnginer from "../../assets/img/cogwheel.svg";
 import energy from "../../assets/img/insurance_energy.svg";
+import {withRouter} from "react-router";
 
-export default class InsuranceItemList extends Component{
-
+ class InsuranceItemList extends Component{
+     goUp(){
+         window.scrollTo({
+             top: 0,
+             left: 0,
+             behavior: 'smooth'
+         });
+     }
     state = {
         insurance: [
             {
@@ -21,6 +28,8 @@ export default class InsuranceItemList extends Component{
                     "و اتفاقات ناگوار، امکان سرمایه‌گذاری حق‌بیمه‌های پرداختی فراهم گردد.",
                 link: "/life-insurance",
                 onClick: () => {
+                    this.goUp();
+                    this.props.history.push("/life-insurance")
                 }
             },
             {
@@ -30,6 +39,9 @@ export default class InsuranceItemList extends Component{
                     " و سرقت به اتومبیل مورد بیمه، سرنشینان آن و اشخاص ثالث می‌باشد.",
                 link: "/car-insurance",
                 onClick: () => {
+                    this.goUp();
+                    this.props.history.push("/car-insurance")
+
                 }
             },
             {
@@ -39,6 +51,8 @@ export default class InsuranceItemList extends Component{
                     "وقوع‌ آتش‌ سوزی‌ که‌ به‌ اموال‌ مورد بیمه وارد می‌ شود را بر اساس‌ شرایط‌ مندرج‌ در بیمه نامه جبران‌ می‌کند.",
                 link: "/fire-insurance",
                 onClick: () => {
+                    this.goUp();
+                    this.props.history.push("/fire-insurance")
                 }
             },
             {
@@ -46,8 +60,11 @@ export default class InsuranceItemList extends Component{
                 title: "باربری",
                 description: "گسترش روز افزون تجارت، دخالت عوامل مختلف در یک فرآیند تجاری باعث آن گردیده که امروزه نظام تجاری ساز کار پیچیده و خاص خود را" +
                     " مطالبه نماید. ورود بیمه گران به این عرصه در جهت تسهیل و ایجاد اطمینان بیشتر بین طرفین تجاری است.",
-                link: "/cargo-insurance",
+                link: "/-insurance",
                 onClick: () => {
+                    this.goUp();
+                    this.props.history.push("/cargo-insurance")
+
                 }
             },
             {
@@ -57,6 +74,8 @@ export default class InsuranceItemList extends Component{
                     "درمانی‌ و بیمارستانی‌ هر یک‌ از بیمه‌ شدگان‌ که ‌براساس‌ شرایط قرارداد و با رعایت‌ فرانشیز توافق‌ شده‌ قابل‌ پرداخت‌ می‌باشد را جبران نماید.",
                 link: "/person-insurance",
                 onClick: () => {
+                    this.goUp();
+                    this.props.history.push("/person-insurance")
                 }
             },
             {
@@ -66,6 +85,8 @@ export default class InsuranceItemList extends Component{
                     " مطالبه نماید. ورود بیمه گران به این عرصه در جهت تسهیل و ایجاد اطمینان بیشتر بین طرفین تجاری است.",
                 link: "/cargo-insurance",
                 onClick: () => {
+                    this.goUp();
+                    this.props.history.push("/cargo-insurance")
                 }
             },
             {
@@ -75,6 +96,8 @@ export default class InsuranceItemList extends Component{
                     " ای مشاغل و فعالیتها تاثیر گذار می باشد. بیمه‌های مهندسی برای تحت پوشش بیمه قرار دادن فعالیت مهندسین در رشته‌های گوناگون می‌باشد.",
                 link: "/engineering-insurance",
                 onClick: () => {
+                    this.goUp();
+                    this.props.history.push("/engineering-insurance")
                 }
 
             },
@@ -83,8 +106,11 @@ export default class InsuranceItemList extends Component{
                 title: "انرژی",
                 description: "گسترش روز افزون تجارت، دخالت عوامل مختلف در یک فرآیند تجاری باعث آن گردیده که امروزه نظام تجاری ساز کار پیچیده و خاص خود را" +
                     " مطالبه نماید. ورود بیمه گران به این عرصه در جهت تسهیل و ایجاد اطمینان بیشتر بین طرفین تجاری است.",
-                link: "/cargo-insurance",
+                link: "/energy-insurance",
                 onClick: () => {
+                    this.goUp();
+                    this.props.history.push("/energy-insurance")
+
                 }
             },
         ]
@@ -112,7 +138,7 @@ export default class InsuranceItemList extends Component{
                         <Row>
 
                             <Col>
-                                <MenuItem logo={array[index + this.second ].logo} title={array[index + this.second ].title}/>
+                                <MenuItem  logo={array[index + this.second ].logo} title={array[index + this.second ].title}/>
 
 
                             </Col>
@@ -146,28 +172,11 @@ export default class InsuranceItemList extends Component{
                 <Row>
 
                     <Col>
-                        <MenuItem logo={this.state.insurance[0].logo} title={this.state.insurance[0].title}/>
+                        <MenuItem  onClick={this.state.insurance[0].onClick} logo={this.state.insurance[0].logo} title={this.state.insurance[0].title}/>
                     </Col>
 
                     <Col>
-                        <MenuItem logo={this.state.insurance[1].logo} title={this.state.insurance[1].title}/>
-                    </Col>
-
-                </Row>
-                </div>
-                <div onClick={this.aboutUs}
-                     style={{
-                         marginTop: "5px"
-                     }}
-                >
-                <Row>
-
-                    <Col>
-                        <MenuItem logo={this.state.insurance[2].logo} title={this.state.insurance[2].title}/>
-                    </Col>
-
-                    <Col>
-                        <MenuItem logo={this.state.insurance[3].logo} title={this.state.insurance[3].title}/>
+                        <MenuItem  onClick={this.state.insurance[1].onClick} logo={this.state.insurance[1].logo} title={this.state.insurance[1].title}/>
                     </Col>
 
                 </Row>
@@ -180,11 +189,11 @@ export default class InsuranceItemList extends Component{
                 <Row>
 
                     <Col>
-                        <MenuItem logo={this.state.insurance[4].logo} title={this.state.insurance[4].title}/>
+                        <MenuItem  onClick={this.state.insurance[2].onClick}  logo={this.state.insurance[2].logo} title={this.state.insurance[2].title}/>
                     </Col>
 
                     <Col>
-                        <MenuItem logo={this.state.insurance[5].logo} title={this.state.insurance[5].title}/>
+                        <MenuItem  onClick={this.state.insurance[3].onClick}  logo={this.state.insurance[3].logo} title={this.state.insurance[3].title}/>
                     </Col>
 
                 </Row>
@@ -197,11 +206,28 @@ export default class InsuranceItemList extends Component{
                 <Row>
 
                     <Col>
-                        <MenuItem logo={this.state.insurance[6].logo} title={this.state.insurance[6].title}/>
+                        <MenuItem  onClick={this.state.insurance[4].onClick}  logo={this.state.insurance[4].logo} title={this.state.insurance[4].title}/>
                     </Col>
 
                     <Col>
-                        <MenuItem logo={this.state.insurance[7].logo} title={this.state.insurance[7].title}/>
+                        <MenuItem  onClick={this.state.insurance[5].onClick}  logo={this.state.insurance[5].logo} title={this.state.insurance[5].title}/>
+                    </Col>
+
+                </Row>
+                </div>
+                <div onClick={this.aboutUs}
+                     style={{
+                         marginTop: "5px"
+                     }}
+                >
+                <Row>
+
+                    <Col>
+                        <MenuItem  onClick={this.state.insurance[6].onClick}  logo={this.state.insurance[6].logo} title={this.state.insurance[6].title}/>
+                    </Col>
+
+                    <Col>
+                        <MenuItem  onClick={this.state.insurance[7].onClick}  logo={this.state.insurance[7].logo} title={this.state.insurance[7].title}/>
                     </Col>
 
                 </Row>
@@ -212,3 +238,4 @@ export default class InsuranceItemList extends Component{
     }
 
 }
+export default withRouter(InsuranceItemList)

@@ -40,3 +40,15 @@
     background: rgba(172, 66, 166, 0.18);
     transition: all ease-in-out 200ms;
 }
+@media screen and (max-width: 1000px)  {
+    .title {
+        float: none;
+        font-size: 12px;
+        padding-top:8px ;
+    }
+    .itemLogo {
+        width: 25px;
+        height: 25px;
+    }
+
+}

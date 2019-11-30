@@ -22,7 +22,7 @@ export default class BurgerMenu extends Component {
         menu :[
             {
                 title:"cmr سامانه صدرو آنلاین",
-                link:"/ssss",
+                link:"/panel",
                 isSubMenu:false,
                 subMenu:[]
 
@@ -160,8 +160,10 @@ export default class BurgerMenu extends Component {
     render() {
         return (
             <div style={{
-                height: "100%",
-                width: "100%"
+                height: "600px",
+                width: "100%",
+                overflowY:"scroll",
+                overflowX:"hidden"
             }}>
                 <div className={style.logoSection}>
                     <Row className={style.logoSectionBackground}>

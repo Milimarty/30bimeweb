@@ -1,13 +1,13 @@
 import React, {Component} from 'react';
 import style from "./ThirdSection.css";
 import {Col, Container, Row} from "reactstrap";
-import bimeomer from '../../assets/img/life-insurance.svg'
-import bimeEnginer from '../../assets/img/cogwheel.svg'
-import car from '../../assets/img/car-insurance.svg'
-import plane from '../../assets/img/safe-flight.svg'
-import fire from '../../assets/img/insurance.svg'
-import human from '../../assets/img/insurance_human.svg'
-import CircleFly from "../../Components/CircleFly/CircleFly";
+import bimeomer from '../../../assets/img/life-insurance.svg'
+import bimeEnginer from '../../../assets/img/cogwheel.svg'
+import car from '../../../assets/img/car-insurance.svg'
+import plane from '../../../assets/img/safe-flight.svg'
+import fire from '../../../assets/img/insurance.svg'
+import human from '../../../assets/img/insurance_human.svg'
+import CircleFly from "../../../Components/CircleFly/CircleFly";
 
 
 export default class ThirdSection extends Component {

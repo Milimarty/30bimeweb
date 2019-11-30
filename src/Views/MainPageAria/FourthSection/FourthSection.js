@@ -2,12 +2,12 @@ import React, {Component} from 'react';
 import style from "./FourthSection.css";
 import {Col, Container, Row} from "reactstrap";
 
-import email from '../../assets/img/email.svg'
-import phoneLogo from '../../assets/img/phone.svg'
-import instagramPink from '../../assets/img/instagram_pink.svg'
-import instagramWhite from '../../assets/img/instagram.svg'
-import whatsappWhite from '../../assets/img/whatsapp.svg'
-import whatsappPink from '../../assets/img/whatsapp_pink.svg'
+import email from '../../../assets/img/email.svg'
+import phoneLogo from '../../../assets/img/phone.svg'
+import instagramPink from '../../../assets/img/instagram_pink.svg'
+import instagramWhite from '../../../assets/img/instagram.svg'
+import whatsappWhite from '../../../assets/img/whatsapp.svg'
+import whatsappPink from '../../../assets/img/whatsapp_pink.svg'
 
 
 export default class ThirdSection extends Component {

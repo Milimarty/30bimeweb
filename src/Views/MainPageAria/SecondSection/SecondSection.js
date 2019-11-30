@@ -1,13 +1,13 @@
 import React, {Component} from 'react';
 import style from "./SecondSection.css";
 import {Col, Row} from "react-bootstrap";
-import CardView from "../../Components/CardView/CardView";
-import bimeomer from '../../assets/img/life-insurance.svg'
-import bimeEnginer from '../../assets/img/cogwheel.svg'
-import car from '../../assets/img/car-insurance.svg'
-import plane from '../../assets/img/safe-flight.svg'
-import fire from '../../assets/img/insurance.svg'
-import human from '../../assets/img/insurance_human.svg'
+import CardView from "../../../Components/CardView/CardView";
+import bimeomer from '../../../assets/img/life-insurance.svg'
+import bimeEnginer from '../../../assets/img/cogwheel.svg'
+import car from '../../../assets/img/car-insurance.svg'
+import plane from '../../../assets/img/safe-flight.svg'
+import fire from '../../../assets/img/insurance.svg'
+import human from '../../../assets/img/insurance_human.svg'
 import index from "eslint-plugin-jsx-a11y/src/util/implicitRoles";
 
 

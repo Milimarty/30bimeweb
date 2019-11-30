@@ -13,7 +13,7 @@ export default class MenuItem extends Component {
     render() {
 
         return (
-                <div style={{
+                <div onClick={this.props.onClick} style={{
                     padding:"2px"
                 }} >
 

@@ -1,6 +1,6 @@
 .thirdSectionContainer {
     text-align: center;
-    background: url("../../assets/img/third_section_wallpaper.svg");
+    background: url("../../../assets/img/third_section_wallpaper.svg");
     height: 800px;
     background-size: cover;
     background-repeat: no-repeat;
@@ -28,7 +28,7 @@
 }
 @media screen and (max-width: 780px)  {
     .thirdSectionContainer {
-        background: url("../../assets/img/third_section_wallpaper.svg");
+        background: url("../../../assets/img/third_section_wallpaper.svg");
         height: 450px;
         background-size: cover;
         background-repeat: no-repeat;

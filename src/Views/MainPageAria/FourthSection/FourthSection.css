@@ -1,6 +1,6 @@
 .fourthSectionContainer {
     text-align: center;
-    background: url("../../assets/img/fourth_section_wallpaper.svg");
+    background: url("../../../assets/img/fourth_section_wallpaper.svg");
     height: 550px;
     background-size: contain;
     background-position: center top;
@@ -227,7 +227,7 @@
 @media screen and  (max-width:1100px ){
     .fourthSectionContainer {
         text-align: center;
-        background: url("../../assets/img/mobile_fourth_section_wallpaper.svg");
+        background: url("../../../assets/img/mobile_fourth_section_wallpaper.svg");
         height: 700px;
         background-size: cover;
     }
@@ -280,7 +280,7 @@
 
     .fourthSectionContainer {
         text-align: center;
-        background: url("../../assets/img/mobile_fourth_section_wallpaper.svg");
+        background: url("../../../assets/img/mobile_fourth_section_wallpaper.svg");
         height: 710px;
         background-size: cover;
     }

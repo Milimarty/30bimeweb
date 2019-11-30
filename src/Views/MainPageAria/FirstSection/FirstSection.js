@@ -1,6 +1,6 @@
 import React, {Component} from 'react';
 import style from "./FirstSection.css";
-import NavBar from "../../Components/navbar/NavBar";
+import NavBar from "../../../Components/navbar/NavBar";
 import ReactDOM from "react-dom";
 
 
