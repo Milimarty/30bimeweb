@@ -1,10 +1,11 @@
 .contentHeader {
     color: black;
     font-weight: bold;
-    font-size:20px;
-    margin: 15px;
+    font-size:25px;
+    margin: 20px;
 
 }
+
 
 @media screen and (max-width: 700px) {
     .contentHeader {

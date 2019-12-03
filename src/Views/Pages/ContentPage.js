@@ -41,6 +41,7 @@ export default class ContentPage extends Component {
                     wordWrap:"break-word",
 
 
+
                 }}>
                     <Container>
                         <ContentBannerImage imageSrc ={this.props.imageCover}/>

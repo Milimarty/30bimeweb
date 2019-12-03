@@ -8,6 +8,7 @@ import ThirdSection from "./Views/MainPageAria/ThirdSection/TihrdSection";
 import FourthSection from "./Views/MainPageAria/FourthSection/FourthSection";
 import MainPage from "./Views/MainPageAria/MainPage/MainPage";
 import CarPage from "./Views/ContentPageAria/CarPage/CarPage";
+import ManagerPage from "./Views/ContentPageAria/ManagerPage/ManagerPage";
 
 class App extends Component {
     render() {
@@ -25,6 +26,9 @@ class App extends Component {
 
                     <Route exact path="/car-insurance" render={() => {
                         return(<CarPage/>)
+                    }}/>
+                    <Route exact path="/managers" render={() => {
+                        return(<ManagerPage/>)
                     }}/>
 
                 </BrowserRouter>
