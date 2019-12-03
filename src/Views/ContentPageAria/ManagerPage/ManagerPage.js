@@ -89,7 +89,6 @@ export default class ManagerPage extends Component {
     };
 
     render() {
-        let mili = "mili";
         return (
 
             <ContentPage imageCover={wallpaper} headerTitle={"مدیران"}>
@@ -114,8 +113,6 @@ export default class ManagerPage extends Component {
 
                         })
                         }
-
-
                     </Col>
                 </Row>
 
