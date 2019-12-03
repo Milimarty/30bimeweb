@@ -4,6 +4,7 @@ import wallpaper from "../../../assets/img/over_view.jpg"
 import {Col, Row} from "reactstrap";
 import style from './OverviewPage.css'
 
+
 export default class OverviewPage extends Component {
 
     state = {
