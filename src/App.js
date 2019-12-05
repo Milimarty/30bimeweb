@@ -1,15 +1,14 @@
 import React, {Component} from 'react';
+
+import {BrowserRouter, Route} from "react-router-dom";
 import style from './App.css';
-import NavBar from "./Components/navbar/NavBar";
-import {BrowserRouter, Redirect, Route} from "react-router-dom";
-import FirstSection from "./Views/MainPageAria/FirstSection/FirstSection";
-import SecondSection from "./Views/MainPageAria/SecondSection/SecondSection";
-import ThirdSection from "./Views/MainPageAria/ThirdSection/TihrdSection";
-import FourthSection from "./Views/MainPageAria/FourthSection/FourthSection";
 import MainPage from "./Views/MainPageAria/MainPage/MainPage";
 import CarPage from "./Views/ContentPageAria/CarPage/CarPage";
 import ManagerPage from "./Views/ContentPageAria/ManagerPage/ManagerPage";
 import OverviewPage from "./Views/ContentPageAria/OverviewPage/OverviewPage";
+import FirePage from "./Views/ContentPageAria/FirePage/FirePage";
+import EnergyPage from "./Views/ContentPageAria/EnergyPage/EnergyPage";
+import AirPage from "./Views/ContentPageAria/AirPage/AirPage";
 
 class App extends Component {
     render() {
@@ -34,6 +33,16 @@ class App extends Component {
                     <Route exact path="/overview" render={() => {
                         return(<OverviewPage/>)
                     }}/>
+                    <Route exact path="/fire-insurance" render={() => {
+                        return(<FirePage/>)
+                    }}/>
+                    <Route exact path="/energy-insurance" render={() => {
+                        return(<EnergyPage/>)
+                    }}/>
+                    <Route exact path="/cargo-insurance" render={() => {
+                        return(<AirPage/>)
+                    }}/>
+
 
                 </BrowserRouter>
 

@@ -31,6 +31,10 @@ export default class ThirdSection extends Component {
                 name: "انجمن حرفه ای صنعت بیمه",
                 link: "http://pii.ir/",
             },
+            {
+                name: "میانگین موزون سنا",
+                link: "https://www.sanarate.ir/",
+            },
         ]
         ,
         onInstagram: true,

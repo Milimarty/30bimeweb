@@ -1,10 +1,8 @@
 import React, {Component} from "react";
-
 import {Container} from "reactstrap";
 import NavBar from "../../Components/navbar/NavBar";
 import FourthSection from "../MainPageAria/FourthSection/FourthSection";
 import ContentBannerImage from "../../Components/ContentBannerImage/ContentBannerImage";
-import wallpaper from "../../assets/img/car_incurance.jpg";
 import ContentHeaderTitle from "../../Components/ContentHeaderTitle/ContentHeaderTitle";
 
 export default class ContentPage extends Component {
@@ -22,6 +20,7 @@ export default class ContentPage extends Component {
                     width:"100%"
                 }}>
                     <div style={{
+                        width: "100%",
                         background:"rgba(38,38,38,0.91)",
                         height:"auto"
 
