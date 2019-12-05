@@ -39,7 +39,7 @@ class App extends Component {
                     <Route exact path="/energy-insurance" render={() => {
                         return(<EnergyPage/>)
                     }}/>
-                    <Route exact path="/cargo-insurance" render={() => {
+                    <Route exact path="/air-insurance" render={() => {
                         return(<AirPage/>)
                     }}/>
 

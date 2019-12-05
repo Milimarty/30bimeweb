@@ -99,7 +99,7 @@ export default class BurgerMenu extends Component {
                         title: "باربری",
                         description: "گسترش روز افزون تجارت، دخالت عوامل مختلف در یک فرآیند تجاری باعث آن گردیده که امروزه نظام تجاری ساز کار پیچیده و خاص خود را" +
                             " مطالبه نماید. ورود بیمه گران به این عرصه در جهت تسهیل و ایجاد اطمینان بیشتر بین طرفین تجاری است.",
-                        link: "/cargo-insurance",
+                        link: "/air-insurance",
                         onClick: () => {
                         }
                     },
@@ -136,7 +136,7 @@ export default class BurgerMenu extends Component {
                         title: "انرژی",
                         description: "گسترش روز افزون تجارت، دخالت عوامل مختلف در یک فرآیند تجاری باعث آن گردیده که امروزه نظام تجاری ساز کار پیچیده و خاص خود را" +
                             " مطالبه نماید. ورود بیمه گران به این عرصه در جهت تسهیل و ایجاد اطمینان بیشتر بین طرفین تجاری است.",
-                        link: "/cargo-insurance",
+                        link: "/energy-insurance",
                         onClick: () => {
                         }
                     },

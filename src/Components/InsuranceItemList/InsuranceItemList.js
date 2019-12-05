@@ -63,7 +63,7 @@ import {withRouter} from "react-router";
                 link: "/-insurance",
                 onClick: () => {
                     this.goUp();
-                    this.props.history.push("/cargo-insurance")
+                    this.props.history.push("/air-insurance")
 
                 }
             },
