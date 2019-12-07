@@ -9,6 +9,10 @@ import OverviewPage from "./Views/ContentPageAria/OverviewPage/OverviewPage";
 import FirePage from "./Views/ContentPageAria/FirePage/FirePage";
 import EnergyPage from "./Views/ContentPageAria/EnergyPage/EnergyPage";
 import AirPage from "./Views/ContentPageAria/AirPage/AirPage";
+import ResponsibilityPage from "./Views/ContentPageAria/ResponsibilityPage/ResponsibilityPage";
+import PersonPage from "./Views/ContentPageAria/PersonPage/PersonPage";
+import EngineerPage from "./Views/ContentPageAria/EngineerPage/EngineerPage";
+import LifeInsurancePage from "./Views/ContentPageAria/LifeInsurancePage/LifeInsurancePage";
 
 class App extends Component {
     render() {
@@ -41,6 +45,18 @@ class App extends Component {
                     }}/>
                     <Route exact path="/air-insurance" render={() => {
                         return(<AirPage/>)
+                    }}/>
+                    <Route exact path="/cargo-insurance" render={() => {
+                        return(<ResponsibilityPage/>)
+                    }}/>
+                    <Route exact path="/person-insurance" render={() => {
+                        return(<PersonPage/>)
+                    }}/>
+                    <Route exact path="/engineering-insurance" render={() => {
+                        return(<EngineerPage/>)
+                    }}/>
+                    <Route exact path="/life-insurance" render={() => {
+                        return(<LifeInsurancePage/>)
                     }}/>
 
 
