@@ -87,6 +87,7 @@ import {Redirect, withRouter} from "react-router";
                                 <img className={style.accountLogo}
                                      src={this.state.profileLogo ? accountLogoPink : accountLogoWhite}/>
                                 <a
+                                    target="_blank"
                                     onMouseEnter={() => {
                                         this.setState({profileLogo: true});
                                     }}

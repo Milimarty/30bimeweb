@@ -19,11 +19,11 @@ class App extends Component {
         return (
             <div>
                 <BrowserRouter>
-                    <Route exact path="/panel" render={() => {
-                        return( <head>
-                            <meta http-equiv = "refresh" content = "2; url = https://p.30bime.ir/login/" />
-                        </head>)
-                    }}/>
+                    {/*<Route exact path="/panel" render={() => {*/}
+                    {/*    return( <head>*/}
+                    {/*        <meta http-equiv = "refresh" content = "2; url = https://p.30bime.ir/login/" />*/}
+                    {/*    </head>)*/}
+                    {/*}}/>*/}
                     <Route exact path="/" render={() => {
                         return(<MainPage/>)
                     }}/>
