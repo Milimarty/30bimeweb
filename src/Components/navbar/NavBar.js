@@ -92,7 +92,7 @@ import {Redirect, withRouter} from "react-router";
                                         this.setState({profileLogo: true});
                                     }}
                                     onMouseLeave={() => this.setState({profileLogo: false})}
-                                    href="http://p.30bime.ir/panel"> cmr سامانه صدرو آنلاین</a>
+                                    href="http://p.30bime.ir/login/"> cmr سامانه صدرو آنلاین</a>
                             </li>
 
                         </ul>
