@@ -142,6 +142,15 @@ export default class ThirdSection extends Component {
                         /></a>
 
                 </div>
+                <div
+                    className={style.logoSocialContainer}
+                >
+                    <a target="_blank" href="https://trustseal.enamad.ir/?id=132328&amp;Code=O04QS9cfFQ1yiY6cYBF1"><img src="https://Trustseal.eNamad.ir/logo.aspx?id=132328&amp;Code=O04QS9cfFQ1yiY6cYBF1" alt={""} style={{cursor:"pointer",
+                        width:"50px" ,
+                        height:"50px"}} id={"O04QS9cfFQ1yiY6cYBF1"}/></a>
+
+                </div>
+
             </div>
 
 

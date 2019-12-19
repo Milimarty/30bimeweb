@@ -13,13 +13,14 @@ import InsuranceItemList from "../InsuranceItemList/InsuranceItemList";
 import burgerMenuOpen from "../../assets/img/burger_menu.svg"
 import BurgerMenu from "../BurgerMenu/BurgerMenu";
 import {Redirect, withRouter} from "react-router";
- class NavBar extends Component {
-     i = 0;
+
+class NavBar extends Component {
+    i = 0;
     state = {
         headerOffset: null,
         pageYOffset: window.pageYOffset,
         profileLogo: false,
-        isBurgerMenuOpen:false,
+        isBurgerMenuOpen: false,
         aboutUsItem: [
             {
                 title: "چشم انداز ,اهداف, ماموریت ها",
@@ -72,9 +73,10 @@ import {Redirect, withRouter} from "react-router";
         });
         this.props.history.push('/')
     };
-    openBurgerMenu = ()=>{
-        this.setState({isBurgerMenuOpen:!this.state.isBurgerMenuOpen})
+    openBurgerMenu = () => {
+        this.setState({isBurgerMenuOpen: !this.state.isBurgerMenuOpen})
     };
+
     render() {
         return (
             <header className={this.state.pageYOffset > this.state.headerOffset ? style.sticky : ''}>
@@ -86,13 +88,13 @@ import {Redirect, withRouter} from "react-router";
                             <li>
                                 <img className={style.accountLogo}
                                      src={this.state.profileLogo ? accountLogoPink : accountLogoWhite}/>
-                                <a
-                                    target="_blank"
-                                    onMouseEnter={() => {
-                                        this.setState({profileLogo: true});
-                                    }}
-                                    onMouseLeave={() => this.setState({profileLogo: false})}
-                                    href="http://p.30bime.ir/login/"> cmr سامانه صدرو آنلاین</a>
+
+                                <a target="_blank"
+                                   onMouseEnter={() => {
+                                       this.setState({profileLogo: true});
+                                   }}
+                                   onMouseLeave={() => this.setState({profileLogo: false})}
+                                   href="http://p.30bime.ir/login/"> cmr سامانه صدرو آنلاین</a>
                             </li>
 
                         </ul>
@@ -101,13 +103,14 @@ import {Redirect, withRouter} from "react-router";
                 <div className={style.container}>
                     <img onClick={this.home} src={logo} alt={"30bime-logo"} className={style.logo}/>
 
-                    <img onClick={this.openBurgerMenu} src={burgerMenuOpen} alt={"30bime-logo"} className={style.humbuergerMenuLogo}/>
+                    <img onClick={this.openBurgerMenu} src={burgerMenuOpen} alt={"30bime-logo"}
+                         className={style.humbuergerMenuLogo}/>
 
 
                     <nav>
                         <ul>
                             <li><Link onClick={this.contactUs} to={'#'}>تماس با ما</Link></li>
-                            <li><Link  to={'#'}>
+                            <li><Link to={'#'}>
                                 رشته های بیمه ای
                                 <div className={[style.insurance, style.navMenu].join(' ')}>
                                     <div className={[style.insurance, style.navMenuItemSection].join(' ')}>
@@ -120,17 +123,18 @@ import {Redirect, withRouter} from "react-router";
                                 <div className={[style.aboutUs, style.navMenu].join(' ')}>
                                     <div className={[style.aboutUs, style.navMenuItemSection].join(' ')}>
                                         {this.state.aboutUsItem.map((item, index) => {
-                                                return (<div
-                                                    onClick={item.onClick}
-                                                    style={{
-                                                        marginTop: "5px"
-                                                    }}>
-                                                    <Link to={item.link}>
-                                                        <MenuItem
-                                                            logo={item.logo}
-                                                            title={item.title}
-                                                        /></Link>
-                                                </div>)})}
+                                            return (<div
+                                                onClick={item.onClick}
+                                                style={{
+                                                    marginTop: "5px"
+                                                }}>
+                                                <Link to={item.link}>
+                                                    <MenuItem
+                                                        logo={item.logo}
+                                                        title={item.title}
+                                                    /></Link>
+                                            </div>)
+                                        })}
                                     </div>
                                 </div>
                             </Link>
@@ -138,8 +142,8 @@ import {Redirect, withRouter} from "react-router";
                             <li style={{
                                 color: "white",
                                 cursor: "default",
-                                margin:"auto !important",
-                                width:"100px !important"
+                                margin: "auto !important",
+                                width: "100px !important"
 
 
                             }}>
@@ -151,13 +155,13 @@ import {Redirect, withRouter} from "react-router";
                     </nav>
 
                     <div
-                        className = {this.state.isBurgerMenuOpen?style.burgerMenu:style.overflowHidden}
+                        className={this.state.isBurgerMenuOpen ? style.burgerMenu : style.overflowHidden}
                     >
                         <BurgerMenu
-                            onCloseClick={()=>{
-                            this.setState({isBurgerMenuOpen:!this.state.isBurgerMenuOpen})
+                            onCloseClick={() => {
+                                this.setState({isBurgerMenuOpen: !this.state.isBurgerMenuOpen})
 
-                        }}>
+                            }}>
 
 
                         </BurgerMenu>
@@ -194,4 +198,4 @@ import {Redirect, withRouter} from "react-router";
 
 }
 
-export default  withRouter(NavBar)
+export default withRouter(NavBar)
